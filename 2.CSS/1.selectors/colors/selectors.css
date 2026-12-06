@@ -1,0 +1,77 @@
+/* there are 6 types of selectors:
+element selector 
+id selector 
+class selector 
+universal selector 
+nested selector 
+direct child selector 
+descendent selector  */
+
+/* 1.element selectors: */
+
+/* p{
+    color:blue;
+    font-size:large;
+}
+h3{
+    color:blueviolet;
+    background-color: burlywood;
+} */
+
+/* 2.id selector  */
+ /* id cant be numbers or any other elements but only letters */
+
+ /* #pid{ 
+    font-family: cursive;
+    color:aquamarine;
+}
+
+#heading{
+    color:crimson;
+    background-color:darkgrey;
+    font-style: oblique;
+} */
+
+/* 3.class selector  */
+/* id selectors have more priority than class selectors; */
+/* Speciality order: id > class > element  */
+
+/* .classheading{
+    color:blue;
+}
+
+.ndhead{
+    color:blueviolet;
+    background-color:blanchedalmond;
+    font-family:cursive;
+} */
+
+/* 4.nested selector: */
+/* all the selectors can be called together for sytling */
+
+/* .ndhead, #id2, #pid{
+    color:blueviolet;
+    background-color:aquamarine;
+    font-family:cursive;
+    font-size:large;
+} */
+
+/* 5.universal selector */
+/* this type of selector is applicable for all the elements tagged in this particular selector: */
+
+/* *{
+    color:brown;
+    background-color:black;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size:large;
+} */
+
+/* ---------------------- colors in css ----------------- */
+
+h1{
+    text-align: center;
+    font-family: cursive;
+    color:aquamarine;
+    font-size:30px;
+    background-color:beige;
+}
